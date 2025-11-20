@@ -87,3 +87,5 @@ If you're getting connection errors:
 3. For mobile testing, make sure both devices are on the same network
 4. Check firewall settings if using IP addresses
 
+
+

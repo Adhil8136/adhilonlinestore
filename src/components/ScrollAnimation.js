@@ -60,3 +60,5 @@ const ScrollAnimation = ({ children, className = '', delay = 0, direction = 'up'
 
 export default ScrollAnimation;
 
+
+

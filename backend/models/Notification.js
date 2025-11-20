@@ -124,3 +124,5 @@ notificationSchema.statics.createProductNotification = async function(product, c
 
 module.exports = mongoose.model('Notification', notificationSchema);
 
+
+
